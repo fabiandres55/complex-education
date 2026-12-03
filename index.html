@@ -219,7 +219,7 @@ footer a { color: var(--hero-ink) }
 <header class="hero" id="top">
   <div class="container hero-grid">
     <div>
-      <span class="pill"><b id="pill-version">2.0.3</b> Ya disponible para Windows y Mac</span>
+      <span class="pill"><b id="pill-version">2.0.4</b> Ya disponible para Windows y Mac</span>
       <h1>Matemáticas que se <span>ven</span> y se <span>mueven</span></h1>
       <p class="lead">Simulaciones 3D, ecuaciones claras y clases listas para proyectar. Un programa hecho para el aula que funciona en el computador de cada docente, con o sin internet.</p>
       <div class="hero-cta">
@@ -401,11 +401,15 @@ footer a { color: var(--hero-ink) }
 <section id="novedades">
   <div class="container">
     <div class="section-head center">
-      <span class="eyebrow">Novedades · Versión <span id="news-version">2.0.3</span></span>
+      <span class="eyebrow">Novedades · Versión <span id="news-version">2.0.4</span></span>
       <h2>Lo nuevo en esta versión</h2>
-      <p>El tanque de agua de 7° vuelve a ser una clase en vivo con PIN, y toda la matriz curricular de matemáticas está dentro del programa: 111 clases interactivas, una por cada tema de Pre-K a 11°, con menús nuevos para Pre-K, Kinder y Transition. Sigue Complex_AI. Llega sola a quienes ya tienen el programa.</p>
+      <p>Llega Salas Portal 3D, un juego de pensamiento espacial para 6° a 10° con dos portales, 30 salas y clase en vivo con PIN. Siguen el tanque de agua en vivo de 7°, las 111 clases de la matriz curricular de Pre-K a 11° y Complex_AI. Llega sola a quienes ya tienen el programa.</p>
     </div>
     <div class="news">
+      <article class="new"><img src="img/n11_salas_portal.jpg" alt="Captura de Salas Portal 3D: un portal turquesa que muestra la sala del otro lado" loading="lazy" width="1280" height="800"><div><span class="tag">6° a 10° · Juego 3D</span><h3>Salas Portal 3D</h3><p>Dos portales, turquesa y violeta: lo que entra por uno sale por el otro. 30 salas en tres bloques que suben de dificultad, para pensar en el espacio y salir de cada una.</p></div></article>
+      <article class="new"><img src="img/n11_lanzamiento.jpg" alt="Captura del nivel 10 de Salas Portal 3D con el lanzador de portales" loading="lazy" width="1280" height="800"><div><span class="tag">Física real</span><h3>Caer, volar y calcular</h3><p>Las caídas y los lanzamientos siguen la física: caer h metros da v = √(2gh) y esa rapidez sale por el otro portal. Con lección, cálculos de portales y ejercicios al tablero.</p></div></article>
+      <article class="new"><img src="img/n11_fantasmas.jpg" alt="Captura de dos compañeros que se ven como fantasmas en la misma sala" loading="lazy" width="1280" height="800"><div><span class="tag">En vivo · PIN</span><h3>Jugar juntos en clase</h3><p>El docente abre la sala con un PIN y elige hasta qué nivel se juega. Los estudiantes que están en la misma sala se ven como fantasmas con su nombre, sin estorbarse.</p></div></article>
+      <article class="new"><img src="img/n11_tablero_docente.jpg" alt="Captura del tablero de progreso del docente" loading="lazy" width="1280" height="800"><div><span class="tag">Docentes</span><h3>El progreso de cada estudiante</h3><p>El tablero del docente muestra en qué sala va cada uno, cuántas resolvió, quién lleva más de cuatro minutos atascado, y con un clic lo sigue en el mapa.</p></div></article>
       <article class="new"><img src="img/n10_tanque_vivo.jpg" alt="Captura del proyector del docente en la clase en vivo del tanque de agua" loading="lazy" width="1280" height="800"><div><span class="tag">7° · Aritmética · En vivo</span><h3>El tanque de agua, ahora en vivo</h3><p>«Equations for our water tank» vuelve a ser una clase en vivo: los estudiantes entran con el PIN y votan y responden desde sus equipos, mientras el proyector muestra el tanque 3D con su bomba y el nivel crítico. ¿Sin internet? La misma clase se dicta sin dispositivos.</p></div></article>
       <article class="new"><img src="img/n9_matriz.jpg" alt="Captura de el menú principal con Pre-K, Kinder y Transition" loading="lazy" width="1280" height="800"><div><span class="tag">Toda la matriz</span><h3>111 clases, una por cada tema</h3><p>Cada tema de la matriz curricular 2026-2027 —grado, área y periodo, de Pre-K a 11°— tiene su clase lista. El menú principal suma Pre-K, Kinder y Transition.</p></div></article>
       <article class="new"><img src="img/n9_tarjetas.jpg" alt="Captura de las tarjetas de periodo en el menú de 7° Estadística" loading="lazy" width="1280" height="800"><div><span class="tag">En cada menú</span><h3>Una tarjeta por periodo</h3><p>En el menú de cada grado y área aparecen las tarjetas «Term 1», «Term 2» y «Term 3». Funcionan sin internet, al lado de los módulos que ya conoce.</p></div></article>
@@ -491,7 +495,7 @@ footer a { color: var(--hero-ink) }
 <footer>
   <div class="container">
     <a class="brand" href="#top"><svg aria-hidden="true"><use href="#logo"/></svg>Complex Education</a>
-    <span>Matemáticas interactivas para el aula · Versión <span id="app-version">2.0.3</span></span>
+    <span>Matemáticas interactivas para el aula · Versión <span id="app-version">2.0.4</span></span>
     <a href="#descargar">Descargar</a>
   </div>
 </footer>
@@ -499,12 +503,12 @@ footer a { color: var(--hero-ink) }
 <script>
 const BASE = "https://dqjaqavudeapmnzrmyzi.supabase.co/storage/v1/object/public/releases/";
 // The version on show is the REAL one: the same latest.json the installed programs read to update.
-// "2.0.3" is only used if the server can't be reached.
-let VERSION = "2.0.3";
+// "2.0.4" is only used if the server can't be reached.
+let VERSION = "2.0.4";
 const KIND = { win: "Windows", arm: "Mac_arm64", intel: "Mac_x86_64" };
 const FILES = {
   win:   { label: "Descargar para Windows",            size: "52 MB" },
-  arm:   { label: "Descargar para Mac con chip Apple", size: "43 MB" },
+  arm:   { label: "Descargar para Mac con chip Apple", size: "42 MB" },
   intel: { label: "Descargar para Mac con Intel",      size: "46 MB" },
 };
 const fileOf = k => "Complex_Education_" + VERSION + "_" + KIND[k] + ".zip";

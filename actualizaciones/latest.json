@@ -1,9 +1,9 @@
 {
- "version": "3.0.1",
- "patch": "patch_3.0.1.pck",
- "size": 21282040,
- "sha256": "1298c094e032142647e96c7f5b3ccaa1d2f394d5a88411d07eb72478d7cfac52",
- "notes": "Internal improvements: updates now download from a faster server.",
- "notes_es": "Mejoras internas: las actualizaciones ahora se descargan desde un servidor más rápido.",
- "url": "https://github.com/fabiandres55/complex-education/releases/download/v3.0.1/patch_3.0.1.pck"
+ "version": "3.0.2",
+ "patch": "patch_3.0.2.pck",
+ "size": 21285192,
+ "sha256": "3a0363853130fb2147bf01e93f86238cfdce7d12993fde56c9a10d3e48e30557",
+ "notes": "Online classes run more smoothly with many students at the same time.",
+ "notes_es": "Las clases en línea funcionan con más fluidez cuando hay muchos estudiantes al mismo tiempo.",
+ "url": "https://github.com/fabiandres55/complex-education/releases/download/v3.0.2/patch_3.0.2.pck"
 }

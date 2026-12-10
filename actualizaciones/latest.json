@@ -1,0 +1,9 @@
+{
+ "version": "3.0.1",
+ "patch": "patch_3.0.1.pck",
+ "size": 21282040,
+ "sha256": "1298c094e032142647e96c7f5b3ccaa1d2f394d5a88411d07eb72478d7cfac52",
+ "notes": "Internal improvements: updates now download from a faster server.",
+ "notes_es": "Mejoras internas: las actualizaciones ahora se descargan desde un servidor más rápido.",
+ "url": "https://github.com/fabiandres55/complex-education/releases/download/v3.0.1/patch_3.0.1.pck"
+}

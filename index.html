@@ -219,7 +219,7 @@ footer a { color: var(--hero-ink) }
 <header class="hero" id="top">
   <div class="container hero-grid">
     <div>
-      <span class="pill"><b id="pill-version">3.0.0</b> Ya disponible para Windows y Mac</span>
+      <span class="pill"><b id="pill-version">3.0.1</b> Ya disponible para Windows y Mac</span>
       <h1>Matemáticas que se <span>ven</span> y se <span>mueven</span></h1>
       <p class="lead">Simulaciones 3D, ecuaciones claras y clases listas para proyectar. Un programa hecho para el aula que funciona en el computador de cada docente, con o sin internet.</p>
       <div class="hero-cta">
@@ -401,7 +401,7 @@ footer a { color: var(--hero-ink) }
 <section id="novedades">
   <div class="container">
     <div class="section-head center">
-      <span class="eyebrow">Novedades · Versión <span id="news-version">3.0.0</span></span>
+      <span class="eyebrow">Novedades · Versión <span id="news-version">3.0.1</span></span>
       <h2>Lo nuevo en esta versión</h2>
       <p>Llega Escuadrón Matemático: todo el curso de 7° es un escuadrón y cada operación con números enteros cuenta para el grupo. Además, Salas Portal 3D se juega en la clase en vivo con PIN, los laboratorios se abren en el navegador y siguen el tanque de agua en vivo, las 111 clases de la matriz curricular y Complex_AI. Llega sola a quienes ya tienen el programa.</p>
     </div>
@@ -443,7 +443,7 @@ footer a { color: var(--hero-ink) }
         <p class="chip-help" id="chip-help" hidden>¿No sabe qué chip tiene su Mac? Menú  → Acerca de esta Mac. Si dice «Chip Apple M1, M2, M3…» use la versión con chip Apple; si dice «Procesador Intel», la versión Intel.</p>
       </div>
       <div class="oses">
-        <a class="os" id="dl-win" rel="noopener"><b>Windows</b><span>Windows 10 y 11 · <span class="sz">52 MB</span></span></a>
+        <a class="os" id="dl-win" rel="noopener"><b>Windows</b><span>Windows 10 y 11 · <span class="sz">56 MB</span></span></a>
         <a class="os" id="dl-arm" rel="noopener"><b>Mac con chip Apple</b><span>M1, M2, M3, M4 · <span class="sz">43 MB</span></span></a>
         <a class="os" id="dl-intel" rel="noopener"><b>Mac con Intel</b><span>Procesador Intel · <span class="sz">46 MB</span></span></a>
       </div>
@@ -501,28 +501,33 @@ footer a { color: var(--hero-ink) }
 <footer>
   <div class="container">
     <a class="brand" href="#top"><svg aria-hidden="true"><use href="#logo"/></svg>Complex Education</a>
-    <span>Matemáticas interactivas para el aula · Versión <span id="app-version">3.0.0</span> · Un producto de <a href="https://complex-co.com/" style="color:inherit">Complex_</a></span>
+    <span>Matemáticas interactivas para el aula · Versión <span id="app-version">3.0.1</span> · Un producto de <a href="https://complex-co.com/" style="color:inherit">Complex_</a></span>
     <a href="#descargar">Descargar</a>
   </div>
 </footer>
 
 <script>
 const BASE = "https://dqjaqavudeapmnzrmyzi.supabase.co/storage/v1/object/public/releases/";
-// The version on show is the REAL one: the same latest.json the installed programs read to update.
-// "3.0.0" is only used if the server can't be reached.
-let VERSION = "3.0.0";
+// Since 3.0.1 the updates are published here, on GitHub (actualizaciones/latest.json); Supabase's
+// latest.json stays at 3.0.1. The version on show is the REAL one: the same file the programs read.
+const MANIFEST = "actualizaciones/latest.json";
+// Installers hosted on GitHub Releases (no download quota). The rest are still in Supabase.
+const DIRECT = { win: "https://github.com/fabiandres55/complex-education/releases/download/v3.0.1/Complex_Education_3.0.1_Windows.zip" };
+// "3.0.1" is only used if the server can't be reached.
+let VERSION = "3.0.1";
 // Installers are not rebuilt for every version: the installed program updates itself to VERSION.
 // These are the newest installers on the server; if one for VERSION is uploaded, it is used instead.
-const INSTALLER = { win: "2.0.7", arm: "2.0.6", intel: "2.0.6" };
+const INSTALLER = { win: "3.0.1", arm: "2.0.6", intel: "2.0.6" };
 const KIND = { win: "Windows", arm: "Mac_arm64", intel: "Mac_x86_64" };
 const FILES = {
-  win:   { label: "Descargar para Windows",            size: "52 MB" },
+  win:   { label: "Descargar para Windows",            size: "56 MB" },
   arm:   { label: "Descargar para Mac con chip Apple", size: "42 MB" },
   intel: { label: "Descargar para Mac con Intel",      size: "46 MB" },
 };
 const fileFor = (v, k) => "Complex_Education_" + v + "_" + KIND[k] + ".zip";
 const fileOf = k => fileFor(INSTALLER[k], k);
-const url = k => BASE + fileOf(k) + "?download";
+const url = k => DIRECT[k] || BASE + fileOf(k) + "?download";
+const newer = (a, b) => { const x = a.split("."), y = b.split("."); for (let i = 0; i < Math.max(x.length, y.length); i++) { const d = (+x[i] || 0) - (+y[i] || 0); if (d) return d > 0; } return false; };
 let pick = "win";
 function paintDownloads() {
   document.getElementById("app-version").textContent = VERSION;
@@ -532,21 +537,22 @@ function paintDownloads() {
   document.getElementById("dl-intel").href = url("intel");
   document.getElementById("primary").href = url(pick);
   document.getElementById("primary-size").textContent = FILES[pick].size;
-  const older = INSTALLER[pick] !== VERSION;
+  const older = newer(VERSION, INSTALLER[pick]);
   const up = document.getElementById("dl-update");
   up.hidden = !older;
   if (older) up.textContent = "Se descarga el instalador " + INSTALLER[pick] + ". La primera vez que lo abra con internet, el programa descarga la versión " + VERSION + " y le pregunta si desea instalarla.";
 }
 async function loadVersion() {
   try {
-    const r = await fetch(BASE + "latest.json?t=" + Date.now(), { cache: "no-store" });
+    let r = await fetch(MANIFEST + "?t=" + Date.now(), { cache: "no-store" });
+    if (!r.ok) r = await fetch(BASE + "latest.json?t=" + Date.now(), { cache: "no-store" });
     const j = await r.json();
     if (j && /^\d+(\.\d+)+$/.test(String(j.version))) VERSION = String(j.version);
   } catch (e) {}
   paintDownloads();
   // an installer for VERSION itself, if one was uploaded
   for (const k of Object.keys(KIND)) {
-    if (INSTALLER[k] === VERSION) continue;
+    if (DIRECT[k] || !newer(VERSION, INSTALLER[k])) continue;
     try {
       const h = await fetch(BASE + fileFor(VERSION, k), { method: "HEAD", cache: "no-store" });
       if (h.ok) INSTALLER[k] = VERSION;
@@ -555,6 +561,7 @@ async function loadVersion() {
   paintDownloads();
   // the real size of each download (the files of that version, on the server)
   for (const k of Object.keys(KIND)) {
+    if (DIRECT[k]) continue;
     try {
       const h = await fetch(BASE + fileOf(k), { method: "HEAD", cache: "no-store" });
       const n = Number(h.headers.get("content-length"));

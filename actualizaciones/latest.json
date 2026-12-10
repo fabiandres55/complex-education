@@ -1,9 +1,9 @@
 {
- "version": "3.0.3",
- "patch": "patch_3.0.3.pck",
- "size": 21293440,
- "sha256": "977927bbfe6ae09030b92f74fef880b3601bbf18b7927bd62bbcbedec7fa121f",
- "notes": "When a jet is shot down in Math Squadron, its pilot ejects and comes down safely by parachute. Students' names can only be changed by their teacher or the administrator.",
- "notes_es": "Cuando se derriba un avión en el Escuadrón Matemático, el piloto sale y baja a salvo en paracaídas. El nombre de los estudiantes solo lo cambia su profesor o el administrador.",
- "url": "https://github.com/fabiandres55/complex-education/releases/download/v3.0.3/patch_3.0.3.pck"
+ "version": "3.0.4",
+ "patch": "patch_3.0.4.pck",
+ "size": 21308740,
+ "sha256": "bd2fd0758ae9da7605ac360827ccc460ad7194f88cdd078b0a3dbbd8d018a8c0",
+ "notes": "Complex_AI: teachers can upload their school's worksheet format and download a printable worksheet of any of their classes as a PDF for the students, with a separate answer sheet. The button for adding material now says Attach files.",
+ "notes_es": "Complex_AI: los docentes pueden subir el formato de taller del colegio y descargar en PDF un taller imprimible de cualquiera de sus clases para los estudiantes, con las respuestas aparte. El botón para agregar material ahora dice Adjuntar archivos.",
+ "url": "https://github.com/fabiandres55/complex-education/releases/download/v3.0.4/patch_3.0.4.pck"
 }

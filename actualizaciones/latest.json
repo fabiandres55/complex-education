@@ -1,9 +1,9 @@
 {
- "version": "3.0.4",
- "patch": "patch_3.0.4.pck",
- "size": 21308740,
- "sha256": "bd2fd0758ae9da7605ac360827ccc460ad7194f88cdd078b0a3dbbd8d018a8c0",
- "notes": "Complex_AI: teachers can upload their school's worksheet format and download a printable worksheet of any of their classes as a PDF for the students, with a separate answer sheet. The button for adding material now says Attach files.",
- "notes_es": "Complex_AI: los docentes pueden subir el formato de taller del colegio y descargar en PDF un taller imprimible de cualquiera de sus clases para los estudiantes, con las respuestas aparte. El botón para agregar material ahora dice Adjuntar archivos.",
- "url": "https://github.com/fabiandres55/complex-education/releases/download/v3.0.4/patch_3.0.4.pck"
+ "version": "3.0.5",
+ "patch": "patch_3.0.5.pck",
+ "size": 21312640,
+ "sha256": "2abcc9b7b957e361170aa9a2d62f463bbb9685096ddbf144128f11633bf19118",
+ "notes": "Warp Rooms: in a live class, levels 1 and 2 now keep their gates after the teacher starts the game (before, the students only saw a wall). Complex_AI: teachers can drag their files from the computer and drop them on a new class, or drop the school format PDF.",
+ "notes_es": "Salas Portal: en la clase en vivo, los niveles 1 y 2 conservan sus portales cuando el docente inicia el juego (antes los estudiantes solo veían una pared). Complex_AI: los docentes pueden arrastrar sus archivos desde el computador y soltarlos en una clase nueva, o soltar el PDF del formato del colegio.",
+ "url": "https://github.com/fabiandres55/complex-education/releases/download/v3.0.5/patch_3.0.5.pck"
 }

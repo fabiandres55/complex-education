@@ -1,9 +1,12 @@
 {
- "version": "3.0.5",
- "patch": "patch_3.0.5.pck",
- "size": 21312640,
- "sha256": "2abcc9b7b957e361170aa9a2d62f463bbb9685096ddbf144128f11633bf19118",
- "notes": "Warp Rooms: in a live class, levels 1 and 2 now keep their gates after the teacher starts the game (before, the students only saw a wall). Complex_AI: teachers can drag their files from the computer and drop them on a new class, or drop the school format PDF.",
- "notes_es": "Salas Portal: en la clase en vivo, los niveles 1 y 2 conservan sus portales cuando el docente inicia el juego (antes los estudiantes solo veían una pared). Complex_AI: los docentes pueden arrastrar sus archivos desde el computador y soltarlos en una clase nueva, o soltar el PDF del formato del colegio.",
- "url": "https://github.com/fabiandres55/complex-education/releases/download/v3.0.5/patch_3.0.5.pck"
+ "version": "3.0.6",
+ "patch": "patch_3.0.6.pck",
+ "size": 21316624,
+ "sha256": "1555f24ede140a486f55773dd4faf8fbcac4a9114c185fceab7974a19d92f68e",
+ "notes": "Updates now download in pieces: if the internet drops or the program is closed, the download goes on from where it was. The card shows the MB downloaded.",
+ "notes_es": "Las actualizaciones ahora se descargan por partes: si el internet se cae o se cierra el programa, la descarga sigue desde donde iba. La tarjeta muestra los MB descargados.",
+ "url": "https://github.com/fabiandres55/complex-education/releases/download/v3.0.6/patch_3.0.6.pck",
+ "urls": [
+  "https://github.com/fabiandres55/complex-education/releases/download/v3.0.6/patch_3.0.6.pck"
+ ]
 }

@@ -1,12 +1,12 @@
 {
- "version": "3.0.6",
- "patch": "patch_3.0.6.pck",
- "size": 21316624,
- "sha256": "1555f24ede140a486f55773dd4faf8fbcac4a9114c185fceab7974a19d92f68e",
- "notes": "Updates now download in pieces: if the internet drops or the program is closed, the download goes on from where it was. The card shows the MB downloaded.",
- "notes_es": "Las actualizaciones ahora se descargan por partes: si el internet se cae o se cierra el programa, la descarga sigue desde donde iba. La tarjeta muestra los MB descargados.",
- "url": "https://github.com/fabiandres55/complex-education/releases/download/v3.0.6/patch_3.0.6.pck",
+ "version": "3.0.8",
+ "patch": "patch_3.0.8.pck",
+ "size": 21354864,
+ "sha256": "674e87a40a666f4977caf7a13a12e8ffab72774bd636d210ce9a5d914e472ac3",
+ "notes": "Complex_AI writes better classes: it follows the school manual (goals, frequent mistakes, exit ticket), checks every answer, and the drawings have a new, cleaner look. Teachers can edit a class with AI, and the administrator chooses the model and rigor for each teacher.",
+ "notes_es": "Complex_AI escribe mejores clases: sigue el manual del colegio (objetivos, errores frecuentes, ticket de salida), revisa cada respuesta y los dibujos tienen un estilo nuevo, más limpio. Los docentes pueden editar una clase con IA y el administrador escoge el modelo y la rigurosidad de cada docente.",
+ "url": "https://github.com/fabiandres55/complex-education/releases/download/v3.0.8/patch_3.0.8.pck",
  "urls": [
-  "https://github.com/fabiandres55/complex-education/releases/download/v3.0.6/patch_3.0.6.pck"
+  "https://github.com/fabiandres55/complex-education/releases/download/v3.0.8/patch_3.0.8.pck"
  ]
 }

@@ -1,12 +1,12 @@
 {
- "version": "3.0.8",
- "patch": "patch_3.0.8.pck",
- "size": 21354864,
- "sha256": "674e87a40a666f4977caf7a13a12e8ffab72774bd636d210ce9a5d914e472ac3",
- "notes": "Complex_AI writes better classes: it follows the school manual (goals, frequent mistakes, exit ticket), checks every answer, and the drawings have a new, cleaner look. Teachers can edit a class with AI, and the administrator chooses the model and rigor for each teacher.",
- "notes_es": "Complex_AI escribe mejores clases: sigue el manual del colegio (objetivos, errores frecuentes, ticket de salida), revisa cada respuesta y los dibujos tienen un estilo nuevo, más limpio. Los docentes pueden editar una clase con IA y el administrador escoge el modelo y la rigurosidad de cada docente.",
- "url": "https://github.com/fabiandres55/complex-education/releases/download/v3.0.8/patch_3.0.8.pck",
+ "version": "3.0.9",
+ "patch": "patch_3.0.9.pck",
+ "size": 21365348,
+ "sha256": "818ff1253ecde11d9ed8400cda941e71c11ce9fd38fb075a482a6ac7db068a7d",
+ "notes": "Complex_AI shows solids and boxes in real 3D: students can turn them with the mouse, and the sliders and calculations stay inside the 3D view, also in full screen. Dark mode has stronger contrast for projectors.",
+ "notes_es": "Complex_AI muestra los sólidos y la caja en 3D real: el estudiante los gira con el mouse y los deslizadores y los cálculos quedan dentro del 3D, también en pantalla completa. El modo oscuro tiene más contraste para proyectores.",
+ "url": "https://github.com/fabiandres55/complex-education/releases/download/v3.0.9/patch_3.0.9.pck",
  "urls": [
-  "https://github.com/fabiandres55/complex-education/releases/download/v3.0.8/patch_3.0.8.pck"
+  "https://github.com/fabiandres55/complex-education/releases/download/v3.0.9/patch_3.0.9.pck"
  ]
 }

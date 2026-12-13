@@ -1,0 +1,9 @@
+STIX Two fonts (STIXTwoText.ttf, STIXTwoText-Italic.ttf, STIXTwoMath.otf), version 2.13 b171
+
+Copyright 2001-2021 The STIX Fonts Project Authors (https://github.com/stipub/stixfonts)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is available with a FAQ at: https://openfontlicense.org (formerly https://scripts.sil.org/OFL)
+
+Cut down to the signs a class uses (hacer_assets.py), otherwise unmodified; used by Complex Education to typeset mathematics (Assets/Math/math_tex.gd).
+The fonts may be bundled, embedded and redistributed with software; they may not be sold by themselves.

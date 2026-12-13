@@ -1,12 +1,12 @@
 {
- "version": "3.0.9",
- "patch": "patch_3.0.9.pck",
- "size": 21365348,
- "sha256": "818ff1253ecde11d9ed8400cda941e71c11ce9fd38fb075a482a6ac7db068a7d",
- "notes": "Complex_AI shows solids and boxes in real 3D: students can turn them with the mouse, and the sliders and calculations stay inside the 3D view, also in full screen. Dark mode has stronger contrast for projectors.",
- "notes_es": "Complex_AI muestra los sólidos y la caja en 3D real: el estudiante los gira con el mouse y los deslizadores y los cálculos quedan dentro del 3D, también en pantalla completa. El modo oscuro tiene más contraste para proyectores.",
- "url": "https://github.com/fabiandres55/complex-education/releases/download/v3.0.9/patch_3.0.9.pck",
+ "version": "3.0.10",
+ "patch": "patch_3.0.10.pck",
+ "size": 21370020,
+ "sha256": "403fb7076e2d653f5a553425f593f542601260f83309f0e0793879e4ee187178",
+ "notes": "Complex_AI: 3D solids in the flat Duolingo look, now also in Practice and To the board; a bottle or tank in equal parts that the class fills with water (fractions).",
+ "notes_es": "Complex_AI: sólidos en 3D con el estilo plano de Duolingo, ahora también en la Práctica y Al tablero; una botella o un tanque en partes iguales que la clase llena con agua (fracciones).",
+ "url": "https://github.com/fabiandres55/complex-education/releases/download/v3.0.10/patch_3.0.10.pck",
  "urls": [
-  "https://github.com/fabiandres55/complex-education/releases/download/v3.0.9/patch_3.0.9.pck"
+  "https://github.com/fabiandres55/complex-education/releases/download/v3.0.10/patch_3.0.10.pck"
  ]
 }

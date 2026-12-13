@@ -3,10 +3,11 @@
  "patch": "patch_3.0.10.pck",
  "size": 21370020,
  "sha256": "403fb7076e2d653f5a553425f593f542601260f83309f0e0793879e4ee187178",
- "notes": "Complex_AI: 3D solids in the flat Duolingo look, now also in Practice and To the board; a bottle or tank in equal parts that the class fills with water (fractions).",
- "notes_es": "Complex_AI: sólidos en 3D con el estilo plano de Duolingo, ahora también en la Práctica y Al tablero; una botella o un tanque en partes iguales que la clase llena con agua (fracciones).",
+ "notes": "",
+ "notes_es": "",
  "url": "https://github.com/fabiandres55/complex-education/releases/download/v3.0.10/patch_3.0.10.pck",
  "urls": [
+  "https://fabiandres55.github.io/complex-education/actualizaciones/patch_3.0.10.pck",
   "https://github.com/fabiandres55/complex-education/releases/download/v3.0.10/patch_3.0.10.pck"
  ]
 }

@@ -1,13 +1,13 @@
 {
- "version": "3.0.11",
- "patch": "patch_3.0.11.pck",
- "size": 21370292,
- "sha256": "92c3f87ebdeab7a6d3de6c11480782f9ce98c0719ba16dabdba35f907713a82a",
+ "version": "3.0.12",
+ "patch": "patch_3.0.12.pck",
+ "size": 21375200,
+ "sha256": "e278e804eb11c008f5e0ceaa29df3b21c626aa696334ca2f69b2258163de567c",
  "notes": "",
  "notes_es": "",
- "url": "https://github.com/fabiandres55/complex-education/releases/download/v3.0.11/patch_3.0.11.pck",
+ "url": "https://github.com/fabiandres55/complex-education/releases/download/v3.0.12/patch_3.0.12.pck",
  "urls": [
-  "https://fabiandres55.github.io/complex-education/actualizaciones/patch_3.0.11.pck",
-  "https://github.com/fabiandres55/complex-education/releases/download/v3.0.11/patch_3.0.11.pck"
+  "https://fabiandres55.github.io/complex-education/actualizaciones/patch_3.0.12.pck",
+  "https://github.com/fabiandres55/complex-education/releases/download/v3.0.12/patch_3.0.12.pck"
  ]
 }

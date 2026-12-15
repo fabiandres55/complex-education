@@ -219,7 +219,7 @@ footer a { color: var(--hero-ink) }
 <header class="hero" id="top">
   <div class="container hero-grid">
     <div>
-      <span class="pill"><b id="pill-version">3.0.1</b> Ya disponible para Windows y Mac</span>
+      <span class="pill"><b id="pill-version">4.0.0</b> Ya disponible para Windows y Mac</span>
       <h1>Matemáticas que se <span>ven</span> y se <span>mueven</span></h1>
       <p class="lead">Simulaciones 3D, ecuaciones claras y clases listas para proyectar. Un programa hecho para el aula que funciona en el computador de cada docente, con o sin internet.</p>
       <div class="hero-cta">
@@ -401,7 +401,7 @@ footer a { color: var(--hero-ink) }
 <section id="novedades">
   <div class="container">
     <div class="section-head center">
-      <span class="eyebrow">Novedades · Versión <span id="news-version">3.0.1</span></span>
+      <span class="eyebrow">Novedades · Versión <span id="news-version">4.0.0</span></span>
       <h2>Lo nuevo en esta versión</h2>
       <p>Llega Escuadrón Matemático: todo el curso de 7° es un escuadrón y cada operación con números enteros cuenta para el grupo. Además, Salas Portal 3D se juega en la clase en vivo con PIN, los laboratorios se abren en el navegador y siguen el tanque de agua en vivo, las 111 clases de la matriz curricular y Complex_AI. Llega sola a quienes ya tienen el programa.</p>
     </div>
@@ -501,7 +501,7 @@ footer a { color: var(--hero-ink) }
 <footer>
   <div class="container">
     <a class="brand" href="#top"><svg aria-hidden="true"><use href="#logo"/></svg>Complex Education</a>
-    <span>Matemáticas interactivas para el aula · Versión <span id="app-version">3.0.1</span> · Un producto de <a href="https://complex-co.com/" style="color:inherit">Complex_</a></span>
+    <span>Matemáticas interactivas para el aula · Versión <span id="app-version">4.0.0</span> · Un producto de <a href="https://complex-co.com/" style="color:inherit">Complex_</a></span>
     <a href="#descargar">Descargar</a>
   </div>
 </footer>
@@ -512,12 +512,12 @@ const BASE = "https://dqjaqavudeapmnzrmyzi.supabase.co/storage/v1/object/public/
 // latest.json stays at 3.0.1. The version on show is the REAL one: the same file the programs read.
 const MANIFEST = "actualizaciones/latest.json";
 // Installers hosted on GitHub Releases (no download quota). The rest are still in Supabase.
-const DIRECT = { win: "https://github.com/fabiandres55/complex-education/releases/download/v3.0.1/Complex_Education_3.0.1_Windows.zip" };
-// "3.0.1" is only used if the server can't be reached.
-let VERSION = "3.0.1";
+const DIRECT = { win: "https://github.com/fabiandres55/complex-education/releases/download/v4.0.0/Complex_Education_4.0.0_Windows.zip" };
+// "4.0.0" is only used if the server can't be reached.
+let VERSION = "4.0.0";
 // Installers are not rebuilt for every version: the installed program updates itself to VERSION.
 // These are the newest installers on the server; if one for VERSION is uploaded, it is used instead.
-const INSTALLER = { win: "3.0.1", arm: "2.0.6", intel: "2.0.6" };
+const INSTALLER = { win: "4.0.0", arm: "2.0.6", intel: "2.0.6" };
 const KIND = { win: "Windows", arm: "Mac_arm64", intel: "Mac_x86_64" };
 const FILES = {
   win:   { label: "Descargar para Windows",            size: "56 MB" },

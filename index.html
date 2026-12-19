@@ -219,7 +219,7 @@ footer a { color: var(--hero-ink) }
 <header class="hero" id="top">
   <div class="container hero-grid">
     <div>
-      <span class="pill"><b id="pill-version">4.0.0</b> Ya disponible para Windows y Mac</span>
+      <span class="pill"><b id="pill-version">4.1.0</b> Ya disponible para Windows y Mac</span>
       <h1>Matemáticas que se <span>ven</span> y se <span>mueven</span></h1>
       <p class="lead">Simulaciones 3D, ecuaciones claras y clases listas para proyectar. Un programa hecho para el aula que funciona en el computador de cada docente, con o sin internet.</p>
       <div class="hero-cta">
@@ -401,11 +401,12 @@ footer a { color: var(--hero-ink) }
 <section id="novedades">
   <div class="container">
     <div class="section-head center">
-      <span class="eyebrow">Novedades · Versión <span id="news-version">4.0.0</span></span>
+      <span class="eyebrow">Novedades · Versión <span id="news-version">4.1.0</span></span>
       <h2>Lo nuevo en esta versión</h2>
-      <p>Llega Escuadrón Matemático: todo el curso de 7° es un escuadrón y cada operación con números enteros cuenta para el grupo. Además, Salas Portal 3D se juega en la clase en vivo con PIN, los laboratorios se abren en el navegador y siguen el tanque de agua en vivo, las 111 clases de la matriz curricular y Complex_AI. Llega sola a quienes ya tienen el programa.</p>
+      <p>En Escuadrón Matemático cada operación va verificada: el problema que ve el piloto en su monitor es el mismo que califica el servidor, también cuando empieza una nueva oleada. Siguen Salas Portal 3D en la clase en vivo con PIN, los laboratorios en el navegador, el tanque de agua en vivo, las 111 clases de la matriz curricular y Complex_AI. Llega sola a quienes ya tienen el programa.</p>
     </div>
     <div class="news">
+      <article class="new"><img src="img/n14_verificado.jpg" alt="Captura del monitor de un piloto de Escuadrón Matemático: la operación −12 − 4 con la respuesta −16" loading="lazy" width="1280" height="800"><div><span class="tag">Escuadrón · 4.1</span><h3>Cada operación, verificada</h3><p>Lo que el estudiante resuelve en su monitor es exactamente lo que se califica, también cuando cambia la oleada. Antes de salir, cada problema se resuelve aparte para comprobar que su respuesta es la correcta y que la historia tiene sentido.</p></div></article>
       <article class="new"><img src="img/n13_escuadron.jpg" alt="Captura de Escuadrón Matemático: en la cubierta del portaaviones, el personal de cubierta da la señal de despegue" loading="lazy" width="1280" height="800"><div><span class="tag">Nuevo · 7° · En vivo</span><h3>Escuadrón Matemático</h3><p>El curso entero es un escuadrón con una sola vida. Para disparar, cada estudiante fija un enemigo y resuelve una operación con números enteros; si acierta, lo derriba. El televisor del salón es el centro de mando, con el ranking de derribos.</p></div></article>
       <article class="new"><img src="img/n13_combate.jpg" alt="Captura del mapa del cañón de Escuadrón Matemático: un río entre paredes de roca" loading="lazy" width="1280" height="800"><div><span class="tag">Escuadrón · 3.0</span><h3>Película, aviones y cuatro mapas</h3><p>Una película con música original presenta la misión y el lanzamiento desde la catapulta. Cada estudiante vuela su propio avión y lo escoge en el hangar. Se combate en un cañón, un fiordo, una selva y un volcán.</p></div></article>
       <article class="new"><img src="img/n13_navegador.jpg" alt="Captura del laboratorio de cónicas: un plano corta el cono en una elipse" loading="lazy" width="1280" height="800"><div><span class="tag">Sin instalar</span><h3>También en el navegador</h3><p>Los laboratorios, con sus visores 3D, se abren en el navegador con la misma cuenta del colegio. Los mundos 3D grandes siguen en la versión de escritorio. <a href="https://labs.complex-education-prueba.pages.dev/">Abrir en el navegador</a></p></div></article>
@@ -501,7 +502,7 @@ footer a { color: var(--hero-ink) }
 <footer>
   <div class="container">
     <a class="brand" href="#top"><svg aria-hidden="true"><use href="#logo"/></svg>Complex Education</a>
-    <span>Matemáticas interactivas para el aula · Versión <span id="app-version">4.0.0</span> · Un producto de <a href="https://complex-co.com/" style="color:inherit">Complex_</a></span>
+    <span>Matemáticas interactivas para el aula · Versión <span id="app-version">4.1.0</span> · Un producto de <a href="https://complex-co.com/" style="color:inherit">Complex_</a></span>
     <a href="#descargar">Descargar</a>
   </div>
 </footer>
@@ -513,8 +514,8 @@ const BASE = "https://dqjaqavudeapmnzrmyzi.supabase.co/storage/v1/object/public/
 const MANIFEST = "actualizaciones/latest.json";
 // Installers hosted on GitHub Releases (no download quota). The rest are still in Supabase.
 const DIRECT = { win: "https://github.com/fabiandres55/complex-education/releases/download/v4.0.0/Complex_Education_4.0.0_Windows.zip" };
-// "4.0.0" is only used if the server can't be reached.
-let VERSION = "4.0.0";
+// "4.1.0" is only used if the server can't be reached.
+let VERSION = "4.1.0";
 // Installers are not rebuilt for every version: the installed program updates itself to VERSION.
 // These are the newest installers on the server; if one for VERSION is uploaded, it is used instead.
 const INSTALLER = { win: "4.0.0", arm: "2.0.6", intel: "2.0.6" };

@@ -445,7 +445,7 @@ footer a { color: var(--hero-ink) }
       </div>
       <div class="oses">
         <a class="os" id="dl-win" rel="noopener"><b>Windows</b><span>Windows 10 y 11 · <span class="sz">56 MB</span></span></a>
-        <a class="os" id="dl-arm" rel="noopener"><b>Mac con chip Apple</b><span>M1, M2, M3, M4 · <span class="sz">43 MB</span></span></a>
+        <a class="os" id="dl-arm" rel="noopener"><b>Mac con chip Apple</b><span>M1, M2, M3, M4 · <span class="sz">42 MB</span></span></a>
         <a class="os" id="dl-intel" rel="noopener"><b>Mac con Intel</b><span>Procesador Intel · <span class="sz">46 MB</span></span></a>
       </div>
       <div class="steps">
@@ -512,8 +512,13 @@ const BASE = "https://dqjaqavudeapmnzrmyzi.supabase.co/storage/v1/object/public/
 // Since 3.0.1 the updates are published here, on GitHub (actualizaciones/latest.json); Supabase's
 // latest.json stays at 3.0.1. The version on show is the REAL one: the same file the programs read.
 const MANIFEST = "actualizaciones/latest.json";
-// Installers hosted on GitHub Releases (no download quota). The rest are still in Supabase.
-const DIRECT = { win: "https://github.com/fabiandres55/complex-education/releases/download/v4.0.0/Complex_Education_4.0.0_Windows.zip" };
+// Installers are downloaded from complex-co.com/descargas/ (a Cloudflare Pages Function that serves
+// them from GitHub Releases). None is downloaded from Supabase any more.
+const DIRECT = {
+  win:   "https://complex-co.com/descargas/Complex_Education_4.0.0_Windows.zip",
+  arm:   "https://complex-co.com/descargas/Complex_Education_2.0.6_Mac_arm64.zip",
+  intel: "https://complex-co.com/descargas/Complex_Education_2.0.6_Mac_x86_64.zip",
+};
 // "4.1.0" is only used if the server can't be reached.
 let VERSION = "4.1.0";
 // Installers are not rebuilt for every version: the installed program updates itself to VERSION.
